@@ -1,0 +1,15 @@
+{
+  "video_path": "samples/20251231_234811_640x480.mp4",
+  "polygon_points": [
+    [1, 87],
+    [315, 179],
+    [483, 2],
+    [635, 3],
+    [636, 70],
+    [334, 312],
+    [0, 188]
+  ],
+  "detection_threshold": 30,
+  "min_contour_area": 500,
+  "motion_sensitivity": 0.02
+}
